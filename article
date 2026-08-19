@@ -1,0 +1,181 @@
+# Ransomware Attack: Root Cause, Symptoms, Analysis, After-Effects and Precautions
+
+## 📌 Overview
+
+Briefly introduce ransomware and explain why it is an important cybersecurity threat.
+
+---
+
+## 🎯 Objectives
+
+- Understand what ransomware is
+- Identify its root causes
+- Recognize common symptoms
+- Analyze how a ransomware attack occurs
+- Understand its after-effects
+- Learn effective preventive measures
+
+---
+
+## 🔐 What is Ransomware?
+
+Explain ransomware in simple terms.
+
+Mention:
+- How it affects systems
+- Encryption of files
+- Ransom demands
+- Possible data theft
+- Organizations commonly targeted
+
+---
+
+## 1. 🌱 Root Cause
+
+Explain how ransomware can enter a system.
+
+### Common Root Causes
+
+- Phishing emails
+- Malicious attachments or links
+- Unpatched software
+- Weak passwords
+- Insecure remote access
+- Misconfigured systems
+- Excessive user privileges
+- Lack of security awareness
+
+---
+
+## 2. 🚨 Symptoms
+
+Describe the warning signs that indicate a possible ransomware attack.
+
+- Files becoming inaccessible
+- Unusual file extensions
+- Unexpected ransom messages
+- Large numbers of files being modified
+- Unusual network activity
+- Security alerts
+- Systems or shared drives becoming unavailable
+
+---
+
+## 3. 🔎 Attack Analysis
+
+Explain how cybersecurity professionals investigate the incident.
+
+### Step 1: Identify Affected Systems
+
+Determine which computers, servers, and accounts are affected.
+
+### Step 2: Find the Initial Access
+
+Investigate whether the attack started through:
+
+- Phishing
+- Vulnerability exploitation
+- Compromised credentials
+- Remote access
+
+### Step 3: Analyze Logs
+
+Examine:
+
+- Authentication logs
+- Network logs
+- Endpoint alerts
+- System events
+
+### Step 4: Determine Attack Scope
+
+Identify how far the attacker moved through the network and what data or systems were affected.
+
+### Step 5: Contain the Attack
+
+Isolate affected systems to prevent further spread.
+
+---
+
+## 4. 💥 After-Effects
+
+### Data Loss
+
+Explain how encrypted or damaged files can become inaccessible.
+
+### Financial Loss
+
+Discuss recovery costs, downtime, and operational losses.
+
+### Business Disruption
+
+Explain how critical services can become unavailable.
+
+### Data Exposure
+
+Mention the possibility of stolen confidential information being exposed.
+
+### Reputation Damage
+
+Explain how customers and partners may lose trust.
+
+### Long-Term Security Risks
+
+Explain how unresolved vulnerabilities can lead to another attack.
+
+---
+
+## 5. 🛡️ Precautions
+
+### 🔄 Regular Updates
+
+Keep operating systems, applications, and security software updated.
+
+### 🔑 Strong Authentication
+
+Use strong passwords and Multi-Factor Authentication (MFA).
+
+### 💾 Secure Backups
+
+Maintain regular backups and verify that they can be restored.
+
+### 👨‍💻 Security Awareness
+
+Train users to recognize phishing emails and suspicious links.
+
+### 🔒 Least Privilege
+
+Give users only the permissions required for their work.
+
+### 🌐 Network Segmentation
+
+Separate critical systems to reduce ransomware's ability to spread.
+
+### 👁️ Continuous Monitoring
+
+Monitor network and endpoint activity for suspicious behavior.
+
+### 🚑 Incident Response Plan
+
+Maintain a documented plan for detecting, containing, and recovering from ransomware.
+
+---
+
+## 6. 📊 Attack Lifecycle
+
+```text
+Initial Access
+      ↓
+Execution
+      ↓
+Privilege Escalation
+      ↓
+Lateral Movement
+      ↓
+Data Access / Theft
+      ↓
+File Encryption
+      ↓
+Ransom Demand
+      ↓
+Response & Recovery
